@@ -1,0 +1,207 @@
+class	module	category
+com.bulletclient.client.compat.anubis.module.impl.client.bkctflqpmnptkckehdv	value	CLIENT
+com.bulletclient.client.compat.anubis.module.impl.combat.crystal.bkctflqpmnptkckehdv	StackMapTable	
+com.bulletclient.client.compat.anubis.module.impl.combat.melee.bkctflqpmnptkckehdv		
+com.bulletclient.client.compat.anubis.module.impl.donutmacros.barmyywqevseuzkmjfd	value	CLIENT
+com.bulletclient.client.compat.anubis.module.impl.donutmacros.bduerghvnfxovuowvek	value	CLIENT
+com.bulletclient.client.compat.anubis.module.impl.donutmacros.bdyoawrbljahdmcyqqi	value	CLIENT
+com.bulletclient.client.compat.anubis.module.impl.donutmacros.benumylyzzmtucdkghr	value	CLIENT
+com.bulletclient.client.compat.anubis.module.impl.donutmacros.bfxqezogxjgsojjjzvw	value	CLIENT
+com.bulletclient.client.compat.anubis.module.impl.donutmacros.bgqurtxjxahwllrsdlj	value	CLIENT
+com.bulletclient.client.compat.anubis.module.impl.donutmacros.bgwhwihbukxgcmfkmlw	value	CLIENT
+com.bulletclient.client.compat.anubis.module.impl.donutmacros.bhchzcpptyvoksmewkr		
+com.bulletclient.client.compat.anubis.module.impl.donutmacros.bhxqotgssmnhsolyerz	value	CLIENT
+com.bulletclient.client.compat.anubis.module.impl.donutmacros.bjbuqboszjjecjhwvtr	value	CLIENT
+com.bulletclient.client.compat.anubis.module.impl.donutmacros.bkctflqpmnptkckehdv	value	CLIENT
+com.bulletclient.client.compat.anubis.module.impl.donutmacros.bobwzwehhhdsnmvhjhg	value	CLIENT
+com.bulletclient.client.compat.anubis.module.impl.donutmacros.bqvfnbleutdmpguxhqn	value	CLIENT
+com.bulletclient.client.compat.anubis.module.impl.donutmacros.brtrqdjaojhkiehriqq	value	CLIENT
+com.bulletclient.client.compat.anubis.module.impl.donutmacros.bssjifcbliuubueddkh		
+com.bulletclient.client.compat.anubis.module.impl.donutmacros.bsxubcxqdnuuobulofm	value	CLIENT
+com.bulletclient.client.compat.anubis.module.impl.donutmacros.btaomodwytqnozbssan	value	CLIENT
+com.bulletclient.client.compat.anubis.module.impl.donutmacros.btewvctgzwuxdhjclwb	value	CLIENT
+com.bulletclient.client.compat.anubis.module.impl.donutmacros.btktsyzjpevueiiqpxe	value	CLIENT
+com.bulletclient.client.compat.anubis.module.impl.donutmacros.bupjcdexpmkvgzzrtxp	value	CLIENT
+com.bulletclient.client.compat.anubis.module.impl.donutmacros.bvgzgwrclrwtmyyzdmz	value	CLIENT
+com.bulletclient.client.compat.anubis.module.impl.donutmacros.bvvjsfohvxmiundfxqx	value	CLIENT
+com.bulletclient.client.compat.anubis.module.impl.donutmacros.bxdqzobyltkxlokvcvp	value	CLIENT
+com.bulletclient.client.compat.anubis.module.impl.donutmacros.bxncoqjatpdqxpxgouc	value	CLIENT
+com.bulletclient.client.compat.anubis.module.impl.donutmacros.bzkstwxwvmfnbzwwxya	value	CLIENT
+com.bulletclient.client.compat.anubis.module.impl.misc.bdyoawrbljahdmcyqqi	value	CLIENT
+com.bulletclient.client.compat.anubis.module.impl.misc.benumylyzzmtucdkghr	value	CLIENT
+com.bulletclient.client.compat.anubis.module.impl.misc.bfxqezogxjgsojjjzvw	value	CLIENT
+com.bulletclient.client.compat.anubis.module.impl.misc.bgwhwihbukxgcmfkmlw	value	CLIENT
+com.bulletclient.client.compat.anubis.module.impl.misc.bhchzcpptyvoksmewkr	value	CLIENT
+com.bulletclient.client.compat.anubis.module.impl.misc.bhxqotgssmnhsolyerz	value	CLIENT
+com.bulletclient.client.compat.anubis.module.impl.misc.bkctflqpmnptkckehdv	value	CLIENT
+com.bulletclient.client.compat.anubis.module.impl.misc.bqvfnbleutdmpguxhqn	value	CLIENT
+com.bulletclient.client.compat.anubis.module.impl.misc.brtrqdjaojhkiehriqq	value	CLIENT
+com.bulletclient.client.compat.anubis.module.impl.misc.bssjifcbliuubueddkh	value	CLIENT
+com.bulletclient.client.compat.anubis.module.impl.misc.bsxubcxqdnuuobulofm	value	CLIENT
+com.bulletclient.client.compat.anubis.module.impl.misc.btewvctgzwuxdhjclwb	value	CLIENT
+com.bulletclient.client.compat.anubis.module.impl.misc.btktsyzjpevueiiqpxe	value	CLIENT
+com.bulletclient.client.compat.anubis.module.impl.misc.bvgzgwrclrwtmyyzdmz	value	CLIENT
+com.bulletclient.client.compat.anubis.module.impl.misc.bvvjsfohvxmiundfxqx	value	CLIENT
+com.bulletclient.client.compat.anubis.module.impl.misc.bzkstwxwvmfnbzwwxya	value	CLIENT
+com.bulletclient.client.compat.anubis.module.impl.misc.spawnerprotect.bkctflqpmnptkckehdv	value	CLIENT
+com.bulletclient.client.compat.anubis.module.impl.render.benumylyzzmtucdkghr	value	CLIENT
+com.bulletclient.client.compat.anubis.module.impl.render.bfxqezogxjgsojjjzvw	value	CLIENT
+com.bulletclient.client.compat.anubis.module.impl.render.bgwhwihbukxgcmfkmlw	value	CLIENT
+com.bulletclient.client.compat.anubis.module.impl.render.bkctflqpmnptkckehdv	value	CLIENT
+com.bulletclient.client.compat.anubis.module.impl.render.brtrqdjaojhkiehriqq		
+com.bulletclient.client.compat.anubis.module.impl.render.bsxubcxqdnuuobulofm	value	CLIENT
+com.bulletclient.client.compat.anubis.module.impl.render.bvvjsfohvxmiundfxqx	value	CLIENT
+com.bulletclient.client.module.modules.combat.barmyywqevseuzkmjfd	DiveSwap	MACE
+com.bulletclient.client.module.modules.combat.batqmzqcbmuzfjtbnmu	Hitboxes	COMBAT
+com.bulletclient.client.module.modules.combat.bdmvtagzavpyabgrtov	PearlCatch	MACE
+com.bulletclient.client.module.modules.combat.bduerghvnfxovuowvek	CrystalOptimizer	CRYSTAL
+com.bulletclient.client.module.modules.combat.bdweqfedteebsuatzjt	WindChargeDeflect	MACE
+com.bulletclient.client.module.modules.combat.bdyoawrbljahdmcyqqi	BackTrack	COMBAT
+com.bulletclient.client.module.modules.combat.befdkyxdvwlsgqbwruu	HitWeb	COMBAT
+com.bulletclient.client.module.modules.combat.bekojfbgwtaepmklxhk	ShieldBreak	COMBAT
+com.bulletclient.client.module.modules.combat.benumylyzzmtucdkghr	Aimbot	COMBAT
+com.bulletclient.client.module.modules.combat.bfxqezogxjgsojjjzvw	AlwaysCrit	COMBAT
+com.bulletclient.client.module.modules.combat.bgqurtxjxahwllrsdlj		
+com.bulletclient.client.module.modules.combat.bgwhwihbukxgcmfkmlw	AntiBot	COMBAT
+com.bulletclient.client.module.modules.combat.bhchzcpptyvoksmewkr	AutoDoubleHand	CRYSTAL
+com.bulletclient.client.module.modules.combat.bhlnjkjecynkkuuajfo	SpearAssist	COMBAT
+com.bulletclient.client.module.modules.combat.bhvdvppnlbjgaonttre	Pearl Chaser	COMBAT
+com.bulletclient.client.module.modules.combat.bhxqotgssmnhsolyerz	BreachSwap	COMBAT
+com.bulletclient.client.module.modules.combat.bimobfjadcpavqmkrgb	KeepSprint	COMBAT
+com.bulletclient.client.module.modules.combat.biwzzcptwarlwsbpttu	StunSlam	COMBAT
+com.bulletclient.client.module.modules.combat.bjbuqboszjjecjhwvtr	CartPop	
+com.bulletclient.client.module.modules.combat.bkctflqpmnptkckehdv	AimAssist	COMBAT
+com.bulletclient.client.module.modules.combat.bmmkgxmjvlxlvmqsszn	Self Catch	MACE
+com.bulletclient.client.module.modules.combat.bmxhdmsyyewusypwexs	KnockbackDistribution	COMBAT
+com.bulletclient.client.module.modules.combat.bobwzwehhhdsnmvhjhg	FastPlace	MOVEMENT
+com.bulletclient.client.module.modules.combat.bowcxqfcmiqxuqqpbbc	HitHolo	VISUALS
+com.bulletclient.client.module.modules.combat.bprnrggxkjavxdbroxw		
+com.bulletclient.client.module.modules.combat.bpzotoruksazpirqayu	TriggerBot	COMBAT
+com.bulletclient.client.module.modules.combat.bqvdvpmbaqjnapcphxm	KillAura	
+com.bulletclient.client.module.modules.combat.bqvfnbleutdmpguxhqn		
+com.bulletclient.client.module.modules.combat.brdmrfeixepxqautxdi	KeyPearl	CRYSTAL
+com.bulletclient.client.module.modules.combat.brjmflnnuwtobramjjj	SpearLunge	COMBAT
+com.bulletclient.client.module.modules.combat.brtrqdjaojhkiehriqq	AttributeSwap	MACE
+com.bulletclient.client.module.modules.combat.bsnsgoscledcgljnroo	ThrowPot	COMBAT
+com.bulletclient.client.module.modules.combat.bssjifcbliuubueddkh		
+com.bulletclient.client.module.modules.combat.bsxubcxqdnuuobulofm	AnchorOptimizer	CRYSTAL
+com.bulletclient.client.module.modules.combat.bszckwcugsbsuzhekpq	Reach	COMBAT
+com.bulletclient.client.module.modules.combat.btaomodwytqnozbssan	StackMapTable	
+com.bulletclient.client.module.modules.combat.btewvctgzwuxdhjclwb	AutoXP	CRYSTAL
+com.bulletclient.client.module.modules.combat.btktsyzjpevueiiqpxe	Auto Hit Crystal	CRYSTAL
+com.bulletclient.client.module.modules.combat.bucoluonrhhcgfjnzzy	WTap	MOVEMENT
+com.bulletclient.client.module.modules.combat.bupjcdexpmkvgzzrtxp		
+com.bulletclient.client.module.modules.combat.bvdpwmeksstpuskuqac	PearlDive	CRYSTAL
+com.bulletclient.client.module.modules.combat.bvgzgwrclrwtmyyzdmz	AutoCartCombo	
+com.bulletclient.client.module.modules.combat.bvvjsfohvxmiundfxqx	AnchorMacro	CRYSTAL
+com.bulletclient.client.module.modules.combat.bxdqzobyltkxlokvcvp	AutoCrystal	CRYSTAL
+com.bulletclient.client.module.modules.combat.bxncoqjatpdqxpxgouc	CrossbowCart	
+com.bulletclient.client.module.modules.combat.bygcbzhhqfasvdhrspw	SafeAnchor	CRYSTAL
+com.bulletclient.client.module.modules.combat.byjelzpbojcrbjcccwc	STap	
+com.bulletclient.client.module.modules.combat.bylqppvrivjcegolaag	PearlStrike	MACE
+com.bulletclient.client.module.modules.combat.bzkstwxwvmfnbzwwxya	BowAimbot	COMBAT
+com.bulletclient.client.module.modules.combat.bzmjafghqhyoewxwcdt	PopCounter	CRYSTAL
+com.bulletclient.client.module.modules.combat.bzujzkwqutjsgvveokp	JumpReset	COMBAT
+com.bulletclient.client.module.modules.combat.mace.benumylyzzmtucdkghr	BreachSwap	
+com.bulletclient.client.module.modules.combat.mace.bfxqezogxjgsojjjzvw	LungeSwap	
+com.bulletclient.client.module.modules.combat.mace.bgwhwihbukxgcmfkmlw		
+com.bulletclient.client.module.modules.combat.mace.bhchzcpptyvoksmewkr	makeConcatWithConstants	MACE
+com.bulletclient.client.module.modules.combat.mace.bkctflqpmnptkckehdv	Auto Mace	MACE
+com.bulletclient.client.module.modules.combat.mace.bqvfnbleutdmpguxhqn	SpearDTap	
+com.bulletclient.client.module.modules.combat.mace.brtrqdjaojhkiehriqq		
+com.bulletclient.client.module.modules.combat.mace.bssjifcbliuubueddkh	SpearReach	
+com.bulletclient.client.module.modules.combat.mace.bsxubcxqdnuuobulofm		
+com.bulletclient.client.module.modules.combat.mace.bvgzgwrclrwtmyyzdmz		
+com.bulletclient.client.module.modules.combat.mace.bvvjsfohvxmiundfxqx	StackFrame	
+com.bulletclient.client.module.modules.donutsmp.bdyoawrbljahdmcyqqi	LightFinder	
+com.bulletclient.client.module.modules.donutsmp.benumylyzzmtucdkghr	Logger	
+com.bulletclient.client.module.modules.donutsmp.bfxqezogxjgsojjjzvw	AutoDeposit	
+com.bulletclient.client.module.modules.donutsmp.bgwhwihbukxgcmfkmlw	ChunkFinder	
+com.bulletclient.client.module.modules.donutsmp.bhchzcpptyvoksmewkr	InventoryCleaner	
+com.bulletclient.client.module.modules.donutsmp.bhxqotgssmnhsolyerz	Opsec	
+com.bulletclient.client.module.modules.donutsmp.bjbuqboszjjecjhwvtr	PacketLog	
+com.bulletclient.client.module.modules.donutsmp.bkctflqpmnptkckehdv	AutoArmor	
+com.bulletclient.client.module.modules.donutsmp.bqvfnbleutdmpguxhqn	ElytraSwap	
+com.bulletclient.client.module.modules.donutsmp.brtrqdjaojhkiehriqq	ClusterFinder	
+com.bulletclient.client.module.modules.donutsmp.bssjifcbliuubueddkh	HoverTotem	
+com.bulletclient.client.module.modules.donutsmp.bsxubcxqdnuuobulofm	AutoReconnect	
+com.bulletclient.client.module.modules.donutsmp.btewvctgzwuxdhjclwb	LightESP	
+com.bulletclient.client.module.modules.donutsmp.btktsyzjpevueiiqpxe	InventoryPresets	
+com.bulletclient.client.module.modules.donutsmp.bupjcdexpmkvgzzrtxp		
+com.bulletclient.client.module.modules.donutsmp.bvgzgwrclrwtmyyzdmz	ExploredMap	
+com.bulletclient.client.module.modules.donutsmp.bvvjsfohvxmiundfxqx	AutoDrain	COMBAT
+com.bulletclient.client.module.modules.donutsmp.bxdqzobyltkxlokvcvp	StashFinder	
+com.bulletclient.client.module.modules.donutsmp.bxncoqjatpdqxpxgouc	StackRefill	
+com.bulletclient.client.module.modules.donutsmp.bzkstwxwvmfnbzwwxya	NoInteract	
+com.bulletclient.client.module.modules.misc.benumylyzzmtucdkghr	AutoClicker	COMBAT
+com.bulletclient.client.module.modules.misc.bfxqezogxjgsojjjzvw	AutoConfig	CLIENT
+com.bulletclient.client.module.modules.misc.bgwhwihbukxgcmfkmlw	Friends	CLIENT
+com.bulletclient.client.module.modules.misc.bkctflqpmnptkckehdv	AccountSwitcher	CLIENT
+com.bulletclient.client.module.modules.misc.bqvfnbleutdmpguxhqn	KillMessage	CLIENT
+com.bulletclient.client.module.modules.misc.brtrqdjaojhkiehriqq	HideNick	CLIENT
+com.bulletclient.client.module.modules.misc.bsxubcxqdnuuobulofm	FakeLag	COMBAT
+com.bulletclient.client.module.modules.misc.bvgzgwrclrwtmyyzdmz	Panic	CLIENT
+com.bulletclient.client.module.modules.misc.bvvjsfohvxmiundfxqx	ClickGUI	CLIENT
+com.bulletclient.client.module.modules.movement.benumylyzzmtucdkghr	Eagle	MOVEMENT
+com.bulletclient.client.module.modules.movement.bfxqezogxjgsojjjzvw	InvMove	MOVEMENT
+com.bulletclient.client.module.modules.movement.bgwhwihbukxgcmfkmlw	Strafe	MOVEMENT
+com.bulletclient.client.module.modules.movement.bkctflqpmnptkckehdv	CounterStrafe	MOVEMENT
+com.bulletclient.client.module.modules.movement.brtrqdjaojhkiehriqq	WindChargeJump	MACE
+com.bulletclient.client.module.modules.movement.bsxubcxqdnuuobulofm	Sprint	MOVEMENT
+com.bulletclient.client.module.modules.movement.bvvjsfohvxmiundfxqx	Scaffold	MOVEMENT
+com.bulletclient.client.module.modules.player.benumylyzzmtucdkghr		
+com.bulletclient.client.module.modules.player.bfxqezogxjgsojjjzvw		
+com.bulletclient.client.module.modules.player.bgwhwihbukxgcmfkmlw	Fake Player	CLIENT
+com.bulletclient.client.module.modules.player.bkctflqpmnptkckehdv	next	MOVEMENT
+com.bulletclient.client.module.modules.player.bqvfnbleutdmpguxhqn	InventorySorter	CLIENT
+com.bulletclient.client.module.modules.player.brtrqdjaojhkiehriqq		
+com.bulletclient.client.module.modules.player.bsxubcxqdnuuobulofm	ChestSteal	CLIENT
+com.bulletclient.client.module.modules.player.bvgzgwrclrwtmyyzdmz	PotRefill	COMBAT
+com.bulletclient.client.module.modules.player.bvvjsfohvxmiundfxqx	AutoTotem	CRYSTAL
+com.bulletclient.client.module.modules.render.barmyywqevseuzkmjfd	setEnabled	CLIENT
+com.bulletclient.client.module.modules.render.batqmzqcbmuzfjtbnmu	KillEffects	VISUALS
+com.bulletclient.client.module.modules.render.bdmvtagzavpyabgrtov	Radar	CLIENT
+com.bulletclient.client.module.modules.render.bduerghvnfxovuowvek	ModuleList	CLIENT
+com.bulletclient.client.module.modules.render.bdyoawrbljahdmcyqqi	FreeLook	VISUALS
+com.bulletclient.client.module.modules.render.befdkyxdvwlsgqbwruu	Keystrokes	CLIENT
+com.bulletclient.client.module.modules.render.bekojfbgwtaepmklxhk	Output	HUD
+com.bulletclient.client.module.modules.render.benumylyzzmtucdkghr	Animations	VISUALS
+com.bulletclient.client.module.modules.render.bfxqezogxjgsojjjzvw	ESP	
+com.bulletclient.client.module.modules.render.bgqurtxjxahwllrsdlj	Inventory	CLIENT
+com.bulletclient.client.module.modules.render.bgwhwihbukxgcmfkmlw	Breadcrumbs	VISUALS
+com.bulletclient.client.module.modules.render.bhchzcpptyvoksmewkr	Effects	CLIENT
+com.bulletclient.client.module.modules.render.bhlnjkjecynkkuuajfo	Watermark	CLIENT
+com.bulletclient.client.module.modules.render.bhvdvppnlbjgaonttre		
+com.bulletclient.client.module.modules.render.bhxqotgssmnhsolyerz	FullBright	VISUALS
+com.bulletclient.client.module.modules.render.bimobfjadcpavqmkrgb	MotionBlur	VISUALS
+com.bulletclient.client.module.modules.render.biwzzcptwarlwsbpttu	Zoom	VISUALS
+com.bulletclient.client.module.modules.render.bjbuqboszjjecjhwvtr	Glow	
+com.bulletclient.client.module.modules.render.bkctflqpmnptkckehdv	close	VISUALS
+com.bulletclient.client.module.modules.render.bmmkgxmjvlxlvmqsszn	Trajectories	VISUALS
+com.bulletclient.client.module.modules.render.bmxhdmsyyewusypwexs	PearlPredictions	VISUALS
+com.bulletclient.client.module.modules.render.bobwzwehhhdsnmvhjhg		
+com.bulletclient.client.module.modules.render.bowcxqfcmiqxuqqpbbc	Keybinds	CLIENT
+com.bulletclient.client.module.modules.render.bprnrggxkjavxdbroxw	ENEMIES	PLAYER
+com.bulletclient.client.module.modules.render.bqvdvpmbaqjnapcphxm	NoHurtCam	VISUALS
+com.bulletclient.client.module.modules.render.bqvfnbleutdmpguxhqn		
+com.bulletclient.client.module.modules.render.brdmrfeixepxqautxdi		
+com.bulletclient.client.module.modules.render.brjmflnnuwtobramjjj		
+com.bulletclient.client.module.modules.render.brtrqdjaojhkiehriqq	Chams	
+com.bulletclient.client.module.modules.render.bssjifcbliuubueddkh	Snippet	
+com.bulletclient.client.module.modules.render.bsxubcxqdnuuobulofm		
+com.bulletclient.client.module.modules.render.bszckwcugsbsuzhekpq	TargetHUD	CLIENT
+com.bulletclient.client.module.modules.render.btaomodwytqnozbssan	Jump Circle	VISUALS
+com.bulletclient.client.module.modules.render.btewvctgzwuxdhjclwb	FPS	CLIENT
+com.bulletclient.client.module.modules.render.btktsyzjpevueiiqpxe	FireSpirit	VISUALS
+com.bulletclient.client.module.modules.render.bupjcdexpmkvgzzrtxp	HandShaders	VISUALS
+com.bulletclient.client.module.modules.render.bvdpwmeksstpuskuqac	RuntimeVisibleAnnotations	
+com.bulletclient.client.module.modules.render.bvgzgwrclrwtmyyzdmz	ChinaHat	VISUALS
+com.bulletclient.client.module.modules.render.bvvjsfohvxmiundfxqx	ArmorAlert	
+com.bulletclient.client.module.modules.render.bxdqzobyltkxlokvcvp	HoleESP	CRYSTAL
+com.bulletclient.client.module.modules.render.bxncoqjatpdqxpxgouc	HitEffect	VISUALS
+com.bulletclient.client.module.modules.render.bygcbzhhqfasvdhrspw	TimerCooldown	CLIENT
+com.bulletclient.client.module.modules.render.byjelzpbojcrbjcccwc		
+com.bulletclient.client.module.modules.render.bylqppvrivjcegolaag	Spotify	CLIENT
+com.bulletclient.client.module.modules.render.bzkstwxwvmfnbzwwxya	Freecam	VISUALS
+com.bulletclient.client.module.modules.render.bzmjafghqhyoewxwcdt	TargetAura	VISUALS
+com.bulletclient.client.module.modules.render.bzujzkwqutjsgvveokp		
